@@ -1,10 +1,11 @@
+
 <div align="center">
- <img width="128" height="128" alt="Глитч-граффити «new» с курсором" src="https://github.com/user-attachments/assets/98254e8f-54a8-4995-af76-b320c85a3b24" />
+ <img width="128" height="128" alt="logo" src="https://github.com/user-attachments/assets/2adc227d-a719-48c7-8869-1f2f4de3c019" />
 </div>
 
 <div align="center">
 
-### new clicker.
+### argus clicker
 
 ![Версия](https://img.shields.io/github/v/release/smadexk/new-clicker.)
 ![Скачиваний](https://img.shields.io/github/downloads/smadexk/new-clicker./total)
@@ -16,7 +17,7 @@
 ## How to install
 
 1. Open the latest [release](https://github.com/smadexk/new-clicker./releases/latest).
-2. Download the new clicker.exe file.
+2. Download the argus.exe
 3. Windows may show a SmartScreen warning. Click "More info", then "Run anyway".
 
 ## Features
@@ -27,7 +28,6 @@ Keys are sent by physical scan code, so Russian/English layout and Caps Lock do 
 * **Repeat or Hold** mode for every action.
 * **Start / stop with F6** from any window.
 * Work timer shown next to the status line.
-* Compact mode, adjustable window height (drag the bar at the bottom).
 * Always-on-top pin and window opacity slider.
 * Dark and light themes, English and Russian interface.
 
